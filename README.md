@@ -1,13 +1,18 @@
-### Hola, soy Oriol 👋
+Estudiante de DAM en Barcelona. Backend, automatización con Python y ciberseguridad.
 
-Estudiante de 2.º de DAM en ILERNA (Barcelona), orientado al **desarrollo backend**, la **automatización con Python** y la **ciberseguridad**.
+Mi [LinkedIn](https://www.linkedin.com/in/oriol-alba-p%C3%A9rez-37a2ab29b/), por si quieres hablar.
 
-- 🔧 **Proyecto destacado:** [AI-Infrastructure-Monitor](https://github.com/Zerofas/AI-Infrastructure-Monitor), un pipeline ETL modular en Python con SQLite, análisis con LLM (Groq · Llama 3.3) y alertas por webhook.
-- 🐧 Administro mi propio servidor Linux (Ubuntu Server) por SSH, con servicios autoalojados.
-- 🛡️ En 2024 reporté una vulnerabilidad validada y recompensada en HackerOne.
-- 🎓 Programas universitarios en Desarrollo de Software e Inteligencia Artificial (Universidad Isabel I).
-- 📌 Buscando prácticas en Barcelona / Vallès o en remoto.
+#### proyectos
 
-**Stack:** Python · Java · SQL · Bash · Git · Docker · Linux
+- [AI-Infrastructure-Monitor](https://github.com/Zerofas/AI-Infrastructure-Monitor) - pipeline ETL modular en Python con SQLite, análisis con LLM (Groq) y alertas por webhook
 
-📫 [LinkedIn](https://www.linkedin.com/in/oriol-alba-p%C3%A9rez-37a2ab29b/)
+#### otros
+
+- Servidor Linux autogestionado (Ubuntu Server, SSH) con servicios autoalojados
+- Bug bounty en HackerOne: una vulnerabilidad validada y recompensada (2024)
+
+#### stack
+
+Python · Java · SQL · Bash · Git · Docker · Linux
+
+Buscando prácticas en Barcelona / Vallès o en remoto.
