@@ -1,6 +1,6 @@
 Estudiante de DAM en Barcelona. Backend, automatización con Python y ciberseguridad.
 
-Mi [LinkedIn](https://www.linkedin.com/in/oriol-alba-p%C3%A9rez-37a2ab29b/), por si quieres hablar.
+Mi [LinkedIn](https://www.linkedin.com/in/oriol-alba/), por si quieres hablar.
 
 #### proyectos
 
